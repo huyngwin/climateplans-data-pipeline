@@ -1,0 +1,6 @@
+pandas
+numpy
+python-dotenv
+supabase
+psycopg2-binary
+requests

@@ -1,0 +1,8 @@
+python/.env
+.env
+__pycache__/
+*.pyc
+*.csv
+*.parquet
+*.xlsx
+.DS_Store
